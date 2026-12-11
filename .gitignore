@@ -1,0 +1,11 @@
+.vscode
+__pycache__
+venv/
+.venv/
+*.pyc
+.pytest_cache/
+
+# Secrets - never commit
+.env
+.env.*
+!.env.example
